@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-label="Logo do ARA 487 Bateria: frasco de vidro de pilha voltaica com placas de cobre e zinco, fio ligando ao voltímetro de agulha">
+  <defs>
+    <linearGradient id="vidro" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset=".35" stop-color="#ffffff" stop-opacity=".05"/>
+      <stop offset=".75" stop-color="#a0c8b9" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="liquido" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8d6b2"/>
+      <stop offset=".5" stop-color="#548c68"/>
+      <stop offset="1" stop-color="#2e6044"/>
+    </linearGradient>
+    <linearGradient id="cobre" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a4a24"/>
+      <stop offset=".4" stop-color="#d98a4e"/>
+      <stop offset=".72" stop-color="#b96a33"/>
+      <stop offset="1" stop-color="#7c3f1c"/>
+    </linearGradient>
+    <linearGradient id="zinco" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6d7278"/>
+      <stop offset=".4" stop-color="#b9bec4"/>
+      <stop offset=".72" stop-color="#8d939a"/>
+      <stop offset="1" stop-color="#5c6167"/>
+    </linearGradient>
+    <radialGradient id="latao" cx=".38" cy=".32" r=".85">
+      <stop offset="0" stop-color="#e8c97e"/>
+      <stop offset=".55" stop-color="#a67c3d"/>
+      <stop offset="1" stop-color="#5f451c"/>
+    </radialGradient>
+    <radialGradient id="mostrador" cx=".5" cy=".42" r=".78">
+      <stop offset="0" stop-color="#faf3dd"/>
+      <stop offset="1" stop-color="#e6d5ac"/>
+    </radialGradient>
+    <linearGradient id="madeira" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b4a2c"/>
+      <stop offset=".6" stop-color="#4a3018"/>
+      <stop offset="1" stop-color="#38240f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- bancada -->
+  <rect x="18" y="192" width="404" height="16" rx="3" fill="url(#madeira)"/>
+  <rect x="18" y="192" width="404" height="3" fill="#ffd696" opacity=".28"/>
+
+  <!-- fio do frasco ao voltímetro -->
+  <path d="M118 34 C 190 2, 268 8, 318 52" fill="none" stroke="#b96a33" stroke-width="3.5"/>
+  <path d="M168 34 C 226 12, 282 18, 330 58" fill="none" stroke="#8d939a" stroke-width="3.5"/>
+
+  <!-- frasco -->
+  <rect x="96" y="18" width="96" height="18" rx="6" fill="#a97c4f" transform="rotate(-2 144 27)"/>
+  <path d="M108 36 h72 v22 c26 8 40 24 40 50 v58 c0 16 -12 26 -28 26 h-96 c-16 0 -28 -10 -28 -26 v-58 c0 -26 14 -42 40 -50 z"
+        fill="url(#vidro)" stroke="#cfe0d8" stroke-opacity=".75" stroke-width="3"/>
+  <clipPath id="dentro">
+    <path d="M108 36 h72 v22 c26 8 40 24 40 50 v58 c0 16 -12 26 -28 26 h-96 c-16 0 -28 -10 -28 -26 v-58 c0 -26 14 -42 40 -50 z"/>
+  </clipPath>
+  <g clip-path="url(#dentro)">
+    <rect x="64" y="104" width="160" height="92" fill="url(#liquido)"/>
+    <ellipse cx="144" cy="104" rx="82" ry="8" fill="#dcf5de" opacity=".55"/>
+    <rect x="104" y="44" width="26" height="132" rx="4" fill="url(#cobre)"/>
+    <rect x="158" y="44" width="26" height="132" rx="4" fill="url(#zinco)"/>
+    <circle cx="96" cy="168" r="5" fill="none" stroke="#ebfff0" stroke-opacity=".8" stroke-width="1.6"/>
+    <circle cx="120" cy="146" r="3.6" fill="none" stroke="#ebfff0" stroke-opacity=".8" stroke-width="1.4"/>
+    <circle cx="146" cy="172" r="4.4" fill="none" stroke="#ebfff0" stroke-opacity=".75" stroke-width="1.5"/>
+    <circle cx="196" cy="152" r="3.4" fill="none" stroke="#ebfff0" stroke-opacity=".8" stroke-width="1.4"/>
+    <circle cx="204" cy="176" r="5.2" fill="none" stroke="#ebfff0" stroke-opacity=".7" stroke-width="1.6"/>
+  </g>
+  <circle cx="117" cy="40" r="6" fill="url(#latao)" stroke="#3d2c12" stroke-width="1.6"/>
+  <circle cx="171" cy="40" r="6" fill="url(#latao)" stroke="#3d2c12" stroke-width="1.6"/>
+  <!-- rótulo manuscrito -->
+  <g transform="rotate(-2.5 144 156)">
+    <rect x="98" y="138" width="92" height="38" rx="3" fill="#f3ead2" stroke="#b39b66"/>
+    <text x="144" y="155" text-anchor="middle" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="16" fill="#3d2c1e">BAT0</text>
+    <text x="144" y="171" text-anchor="middle" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="13" fill="#27436b">78,0%</text>
+  </g>
+
+  <!-- voltímetro -->
+  <circle cx="338" cy="122" r="72" fill="url(#latao)" stroke="#3d2c12" stroke-width="3"/>
+  <circle cx="338" cy="122" r="60" fill="url(#mostrador)" stroke="#8a6a35" stroke-width="2"/>
+  <g stroke="#3d2c1e" stroke-width="2.4">
+    <line x1="292" y1="160" x2="300" y2="152"/>
+    <line x1="284" y1="122" x2="295" y2="122"/>
+    <line x1="300" y1="84" x2="307" y2="92"/>
+    <line x1="338" y1="68" x2="338" y2="79"/>
+    <line x1="376" y1="84" x2="369" y2="92"/>
+    <line x1="392" y1="122" x2="381" y2="122"/>
+    <line x1="384" y1="160" x2="376" y2="152"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="12" fill="#3d2c1e" text-anchor="middle">
+    <text x="302" y="158">0</text>
+    <text x="338" y="92">7,5</text>
+    <text x="374" y="158">15</text>
+  </g>
+  <text x="338" y="156" text-anchor="middle" font-family="Georgia,serif" font-size="10" letter-spacing="3" fill="#6b543a">VOLTS</text>
+  <g transform="rotate(64 338 122)">
+    <polygon points="338,76 342,126 334,126" fill="#a63d2a"/>
+  </g>
+  <circle cx="338" cy="122" r="8" fill="url(#latao)" stroke="#3d2c12" stroke-width="2"/>
+  <circle cx="338" cy="122" r="2.6" fill="#3d2c12"/>
+</svg>
