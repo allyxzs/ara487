@@ -1,0 +1,18 @@
+[package]
+name = "ara487"
+version = "0.1.0"
+edition = "2021"
+description = "ARA 487 Bateria — saúde da bateria lida localmente de /sys/class/power_supply, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara487"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara487"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
