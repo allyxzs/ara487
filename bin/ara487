@@ -1,0 +1,12 @@
+#!/bin/sh
+# Lançador do ARA 487 — Bateria.
+# Usa o binário de release se ele já existir; senão compila e roda
+# com o cargo do sistema. Nenhuma crate externa é baixada.
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara487"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
